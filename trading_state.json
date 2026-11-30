@@ -12,6 +12,17 @@
       "take_profit": 46.69176299255569,
       "risk_amount": 6452.5546300000005,
       "position_id": "XAGUSD_1795745300.371969"
+    },
+    "BTCUSD": {
+      "asset": "BTCUSD",
+      "direction": "SHORT",
+      "entry_price": 58585.5,
+      "entry_time": "2026-11-30T15:34:42.345748",
+      "quantity": 0.5002308987331935,
+      "stop_loss": 59946.05785982746,
+      "take_profit": 54503.826420517624,
+      "risk_amount": 6805.93081,
+      "position_id": "BTCUSD_1796052882.345749"
     }
   },
   "trades": [
@@ -7325,7 +7336,8 @@
     }
   ],
   "oanda_trade_ids": {
-    "XAGUSD": "5643"
+    "XAGUSD": "5643",
+    "BTCUSD": "5734"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-11-30",
