@@ -1,6 +1,6 @@
 {
   "account_equity": 139528.4068,
-  "daily_pnl": 1101.1898999999976,
+  "daily_pnl": 0.0,
   "positions": {
     "XAGUSD": {
       "asset": "XAGUSD",
@@ -7268,6 +7268,6 @@
     "XAUUSD_M15": "5696"
   },
   "oanda_initial_balance": 99997.7957,
-  "daily_baseline_date": "2026-11-29",
-  "daily_baseline_balance": 138427.2169
+  "daily_baseline_date": "2026-11-30",
+  "daily_baseline_balance": 139528.4068
 }
