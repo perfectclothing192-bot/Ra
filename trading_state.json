@@ -34,6 +34,17 @@
       "take_profit": 3908.159221883829,
       "risk_amount": 6976.420340000001,
       "position_id": "XAUUSD_M15_1795995241.491452"
+    },
+    "USOIL": {
+      "asset": "USOIL",
+      "direction": "SHORT",
+      "entry_price": 85.219,
+      "entry_time": "2026-11-30T07:08:18.671972",
+      "quantity": 7607.007613197499,
+      "stop_loss": 85.67755221229807,
+      "take_profit": 84.76459115080772,
+      "risk_amount": 6976.420340000001,
+      "position_id": "USOIL_1796022498.671974"
     }
   },
   "trades": [
@@ -7265,7 +7276,8 @@
   "oanda_trade_ids": {
     "XAGUSD": "5643",
     "BTCUSD_FIB": "5681",
-    "XAUUSD_M15": "5696"
+    "XAUUSD_M15": "5696",
+    "USOIL": "5700"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-11-30",
