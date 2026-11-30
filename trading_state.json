@@ -1,6 +1,6 @@
 {
-  "account_equity": 136507.1772,
-  "daily_pnl": -3021.2295999999915,
+  "account_equity": 136609.5615,
+  "daily_pnl": -2918.8452999999863,
   "positions": {
     "XAGUSD": {
       "asset": "XAGUSD",
@@ -23,17 +23,6 @@
       "take_profit": 54503.826420517624,
       "risk_amount": 6805.93081,
       "position_id": "BTCUSD_1796052882.345749"
-    },
-    "GBPUSD_FIB": {
-      "asset": "GBPUSD_FIB",
-      "direction": "LONG",
-      "entry_price": 1.30318,
-      "entry_time": "2026-11-30T18:08:36.079116",
-      "quantity": 119979.12587471354,
-      "stop_loss": 1.30175780284482,
-      "take_profit": 1.30354,
-      "risk_amount": 6825.35886,
-      "position_id": "GBPUSD_FIB_1796062116.079118"
     }
   },
   "trades": [
@@ -7356,12 +7345,23 @@
       "pnl": 389.639,
       "pnl_percent": 0.28543480862484644,
       "strategy": "USOIL_FIB"
+    },
+    {
+      "asset": "GBPUSD_FIB",
+      "entry_price": 1.30318,
+      "exit_price": 1.30354,
+      "direction": "LONG",
+      "quantity": 119979.12587471354,
+      "entry_time": "2026-11-30T18:08:36.079116",
+      "exit_time": "2026-11-30T18:33:44.707857",
+      "pnl": 102.3843,
+      "pnl_percent": 0.07494665737580893,
+      "strategy": "GBPUSD_FIB"
     }
   ],
   "oanda_trade_ids": {
     "XAGUSD": "5643",
-    "BTCUSD": "5734",
-    "GBPUSD_FIB": "5744"
+    "BTCUSD": "5734"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-11-30",
