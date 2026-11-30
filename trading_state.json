@@ -1,6 +1,6 @@
 {
-  "account_equity": 143961.5977,
-  "daily_pnl": 4433.190900000016,
+  "account_equity": 142098.2514,
+  "daily_pnl": 2569.8446000000113,
   "positions": {
     "XAGUSD": {
       "asset": "XAGUSD",
@@ -34,17 +34,6 @@
       "take_profit": 3908.159221883829,
       "risk_amount": 6976.420340000001,
       "position_id": "XAUUSD_M15_1795995241.491452"
-    },
-    "USOIL_FIB": {
-      "asset": "USOIL_FIB",
-      "direction": "SHORT",
-      "entry_price": 84.732,
-      "entry_time": "2026-11-30T13:08:39.269387",
-      "quantity": 3257.9737257767915,
-      "stop_loss": 85.17387464300583,
-      "take_profit": 83.941,
-      "risk_amount": 7198.079885000001,
-      "position_id": "USOIL_FIB_1796044119.269388"
     }
   },
   "trades": [
@@ -7319,13 +7308,24 @@
       "pnl": 30.5658,
       "pnl_percent": 0.021231912182369448,
       "strategy": "GBPUSD_FIB"
+    },
+    {
+      "asset": "USOIL_FIB",
+      "entry_price": 84.732,
+      "exit_price": 85.177,
+      "direction": "SHORT",
+      "quantity": 3257.9737257767915,
+      "entry_time": "2026-11-30T13:08:39.269387",
+      "exit_time": "2026-11-30T13:34:28.942322",
+      "pnl": -1861.8129,
+      "pnl_percent": -1.3102292826665984,
+      "strategy": "USOIL_FIB"
     }
   ],
   "oanda_trade_ids": {
     "XAGUSD": "5643",
     "BTCUSD_FIB": "5681",
-    "XAUUSD_M15": "5696",
-    "USOIL_FIB": "5724"
+    "XAUUSD_M15": "5696"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-11-30",
