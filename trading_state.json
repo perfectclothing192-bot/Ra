@@ -1,6 +1,6 @@
 {
   "account_equity": 136586.3649,
-  "daily_pnl": -2942.041900000011,
+  "daily_pnl": 0.0,
   "positions": {
     "XAGUSD": {
       "asset": "XAGUSD",
@@ -23,6 +23,17 @@
       "take_profit": 54503.826420517624,
       "risk_amount": 6805.93081,
       "position_id": "BTCUSD_1796052882.345749"
+    },
+    "XAUUSD_M15": {
+      "asset": "XAUUSD_M15",
+      "direction": "SHORT",
+      "entry_price": 3619.825,
+      "entry_time": "2026-12-01T00:08:12.241863",
+      "quantity": 223.39791204966303,
+      "stop_loss": 3638.1671183725703,
+      "take_profit": 3564.7986448822885,
+      "risk_amount": 6829.3182449999995,
+      "position_id": "XAUUSD_M15_1796083692.241865"
     }
   },
   "trades": [
@@ -7361,9 +7372,10 @@
   ],
   "oanda_trade_ids": {
     "XAGUSD": "5643",
-    "BTCUSD": "5734"
+    "BTCUSD": "5734",
+    "XAUUSD_M15": "5751"
   },
   "oanda_initial_balance": 99997.7957,
-  "daily_baseline_date": "2026-11-30",
-  "daily_baseline_balance": 139528.4068
+  "daily_baseline_date": "2026-12-01",
+  "daily_baseline_balance": 136586.3649
 }
