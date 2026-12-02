@@ -1,6 +1,6 @@
 {
-  "account_equity": 121859.2411,
-  "daily_pnl": -4368.453900000008,
+  "account_equity": 121005.1355,
+  "daily_pnl": -5222.559500000003,
   "positions": {
     "XAGUSD": {
       "asset": "XAGUSD",
@@ -12,17 +12,6 @@
       "take_profit": 46.69176299255569,
       "risk_amount": 6452.5546300000005,
       "position_id": "XAGUSD_1795745300.371969"
-    },
-    "XAUUSD_FIB": {
-      "asset": "XAUUSD_FIB",
-      "direction": "LONG",
-      "entry_price": 3658.25,
-      "entry_time": "2026-12-02T15:08:42.258774",
-      "quantity": 31.823505927504467,
-      "stop_loss": 3639.1038943858666,
-      "take_profit": 3679.935,
-      "risk_amount": 6092.962055,
-      "position_id": "XAUUSD_FIB_1796224122.258775"
     }
   },
   "trades": [
@@ -7501,11 +7490,22 @@
       "pnl": -91.8195,
       "pnl_percent": -0.07534881981141765,
       "strategy": "GBPUSD_FIB"
+    },
+    {
+      "asset": "XAUUSD_FIB",
+      "entry_price": 3658.25,
+      "exit_price": 3639.065,
+      "direction": "LONG",
+      "quantity": 31.823505927504467,
+      "entry_time": "2026-12-02T15:08:42.258774",
+      "exit_time": "2026-12-02T15:34:04.247092",
+      "pnl": -854.1056,
+      "pnl_percent": -0.7058424392244079,
+      "strategy": "XAUUSD_FIB"
     }
   ],
   "oanda_trade_ids": {
-    "XAGUSD": "5643",
-    "XAUUSD_FIB": "5820"
+    "XAGUSD": "5643"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-02",
