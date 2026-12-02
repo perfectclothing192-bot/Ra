@@ -12,6 +12,17 @@
       "take_profit": 46.69176299255569,
       "risk_amount": 6452.5546300000005,
       "position_id": "XAGUSD_1795745300.371969"
+    },
+    "EURUSD_FIB": {
+      "asset": "EURUSD_FIB",
+      "direction": "LONG",
+      "entry_price": 1.08558,
+      "entry_time": "2026-12-02T16:08:50.681888",
+      "quantity": 139460.96061628018,
+      "stop_loss": 1.0844954210704802,
+      "take_profit": 1.08622,
+      "risk_amount": 6050.256775000001,
+      "position_id": "EURUSD_FIB_1796227730.681889"
     }
   },
   "trades": [
@@ -7505,7 +7516,8 @@
     }
   ],
   "oanda_trade_ids": {
-    "XAGUSD": "5643"
+    "XAGUSD": "5643",
+    "EURUSD_FIB": "5826"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-02",
