@@ -23,6 +23,17 @@
       "take_profit": 49045.02662972569,
       "risk_amount": 6279.060995,
       "position_id": "BTCUSD_1796290470.858776"
+    },
+    "EURUSD_FIB": {
+      "asset": "EURUSD_FIB",
+      "direction": "SHORT",
+      "entry_price": 1.0818,
+      "entry_time": "2026-12-03T16:33:59.368860",
+      "quantity": 132196.1532368622,
+      "stop_loss": 1.0831227664220433,
+      "take_profit": 1.08063,
+      "risk_amount": 6994.5853050000005,
+      "position_id": "EURUSD_FIB_1796315639.368861"
     }
   },
   "trades": [
@@ -7661,7 +7672,8 @@
   ],
   "oanda_trade_ids": {
     "XAUUSD_M15": "5873",
-    "BTCUSD": "5897"
+    "BTCUSD": "5897",
+    "EURUSD_FIB": "5903"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-03",
