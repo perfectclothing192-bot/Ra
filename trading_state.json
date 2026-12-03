@@ -34,6 +34,17 @@
       "take_profit": 56001.16555176249,
       "risk_amount": 6129.607515,
       "position_id": "BTCUSD_1796274536.950084"
+    },
+    "USOIL_FIB": {
+      "asset": "USOIL_FIB",
+      "direction": "SHORT",
+      "entry_price": 87.435,
+      "entry_time": "2026-12-03T06:34:04.841193",
+      "quantity": 1516.3349667846378,
+      "stop_loss": 87.83923835427325,
+      "take_profit": 87.194,
+      "risk_amount": 6129.607515,
+      "position_id": "USOIL_FIB_1796279644.841194"
     }
   },
   "trades": [
@@ -7625,7 +7636,8 @@
   "oanda_trade_ids": {
     "XAGUSD": "5643",
     "XAUUSD_M15": "5873",
-    "BTCUSD": "5879"
+    "BTCUSD": "5879",
+    "USOIL_FIB": "5883"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-03",
