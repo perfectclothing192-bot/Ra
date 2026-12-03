@@ -34,6 +34,17 @@
       "take_profit": 1.08063,
       "risk_amount": 6994.5853050000005,
       "position_id": "EURUSD_FIB_1796315639.368861"
+    },
+    "XAGUSD_RSI2": {
+      "asset": "XAGUSD_RSI2",
+      "direction": "LONG",
+      "entry_price": 46.177,
+      "entry_time": "2026-12-03T20:34:01.597485",
+      "quantity": 3175.091608371668,
+      "stop_loss": 46.06685222841197,
+      "take_profit": 46.335499999999996,
+      "risk_amount": 6994.5853050000005,
+      "position_id": "XAGUSD_RSI2_1796330041.597485"
     }
   },
   "trades": [
@@ -7673,7 +7684,8 @@
   "oanda_trade_ids": {
     "XAUUSD_M15": "5873",
     "BTCUSD": "5897",
-    "EURUSD_FIB": "5903"
+    "EURUSD_FIB": "5903",
+    "XAGUSD_RSI2": "5907"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-03",
