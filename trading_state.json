@@ -23,6 +23,17 @@
       "take_profit": 1.30008,
       "risk_amount": 6047.923290000001,
       "position_id": "GBPUSD_FIB_1796234916.173655"
+    },
+    "XAUUSD_ORB": {
+      "asset": "XAUUSD_ORB",
+      "direction": "LONG",
+      "entry_price": 3647.975,
+      "entry_time": "2026-12-03T00:33:52.277363",
+      "quantity": 117.35587234252137,
+      "stop_loss": 3637.815,
+      "take_profit": 3668.2949999999996,
+      "risk_amount": 5961.678315000001,
+      "position_id": "XAUUSD_ORB_1796258032.277364"
     }
   },
   "trades": [
@@ -7565,7 +7576,8 @@
   ],
   "oanda_trade_ids": {
     "XAGUSD": "5643",
-    "GBPUSD_FIB": "5832"
+    "GBPUSD_FIB": "5832",
+    "XAUUSD_ORB": "5855"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-03",
