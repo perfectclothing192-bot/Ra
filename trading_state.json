@@ -1,6 +1,6 @@
 {
-  "account_equity": 130980.5634,
-  "daily_pnl": -7317.0141999999905,
+  "account_equity": 130498.337,
+  "daily_pnl": -7799.24059999999,
   "positions": {
     "BTCUSD": {
       "asset": "BTCUSD",
@@ -12,17 +12,6 @@
       "take_profit": 49045.02662972569,
       "risk_amount": 6279.060995,
       "position_id": "BTCUSD_1796290470.858776"
-    },
-    "EURUSD_FIB": {
-      "asset": "EURUSD_FIB",
-      "direction": "SHORT",
-      "entry_price": 1.08024,
-      "entry_time": "2026-12-04T12:34:18.363753",
-      "quantity": 171366.42490623836,
-      "stop_loss": 1.0811954129657522,
-      "take_profit": 1.07897,
-      "risk_amount": 6549.0281700000005,
-      "position_id": "EURUSD_FIB_1796387658.363755"
     }
   },
   "trades": [
@@ -7765,11 +7754,22 @@
       "pnl": -369.4308,
       "pnl_percent": -0.2820500923269047,
       "strategy": "XAGUSD_RSI2"
+    },
+    {
+      "asset": "EURUSD_FIB",
+      "entry_price": 1.08024,
+      "exit_price": 1.0821,
+      "direction": "SHORT",
+      "quantity": 171366.42490623836,
+      "entry_time": "2026-12-04T12:34:18.363753",
+      "exit_time": "2026-12-04T13:33:56.512920",
+      "pnl": -482.2264,
+      "pnl_percent": -0.36952685458359524,
+      "strategy": "EURUSD_FIB"
     }
   ],
   "oanda_trade_ids": {
-    "BTCUSD": "5897",
-    "EURUSD_FIB": "5956"
+    "BTCUSD": "5897"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-04",
