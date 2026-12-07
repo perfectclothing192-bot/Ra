@@ -1,5 +1,5 @@
 {
-  "account_equity": 133662.0108,
+  "account_equity": 133764.8344,
   "daily_pnl": 0.0,
   "positions": {
     "BTCUSD": {
@@ -23,6 +23,17 @@
       "take_profit": 84.116,
       "risk_amount": 6660.89254,
       "position_id": "USOIL_FIB_1796416436.184143"
+    },
+    "XAUUSD_ORB": {
+      "asset": "XAUUSD_ORB",
+      "direction": "LONG",
+      "entry_price": 3809.83,
+      "entry_time": "2026-12-07T00:08:26.908271",
+      "quantity": 54.78797231210329,
+      "stop_loss": 3785.415,
+      "take_profit": 3858.66,
+      "risk_amount": 6688.24172,
+      "position_id": "XAUUSD_ORB_1796602106.908272"
     }
   },
   "trades": [
@@ -7805,9 +7816,10 @@
   ],
   "oanda_trade_ids": {
     "BTCUSD": "5964",
-    "USOIL_FIB": "5968"
+    "USOIL_FIB": "5968",
+    "XAUUSD_ORB": "6113"
   },
   "oanda_initial_balance": 99997.7957,
-  "daily_baseline_date": "2026-12-06",
-  "daily_baseline_balance": 133662.0108
+  "daily_baseline_date": "2026-12-07",
+  "daily_baseline_balance": 133764.8344
 }
