@@ -1,6 +1,6 @@
 {
   "account_equity": 119868.5187,
-  "daily_pnl": -13896.315699999992,
+  "daily_pnl": 0.0,
   "positions": {
     "BTCUSD": {
       "asset": "BTCUSD",
@@ -7964,6 +7964,6 @@
     "BTCUSD": "5964"
   },
   "oanda_initial_balance": 99997.7957,
-  "daily_baseline_date": "2026-12-07",
-  "daily_baseline_balance": 133764.8344
+  "daily_baseline_date": "2026-12-08",
+  "daily_baseline_balance": 119868.5187
 }
