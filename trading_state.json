@@ -12,6 +12,17 @@
       "take_profit": 40944.07780828373,
       "risk_amount": 6660.89254,
       "position_id": "BTCUSD_1796411311.248301"
+    },
+    "GBPUSD": {
+      "asset": "GBPUSD",
+      "direction": "LONG",
+      "entry_price": 1.2986,
+      "entry_time": "2026-12-08T02:33:46.509714",
+      "quantity": 562375.9296182516,
+      "stop_loss": 1.2980671334938652,
+      "take_profit": 1.299588,
+      "risk_amount": 5993.425935,
+      "position_id": "GBPUSD_1796697226.509716"
     }
   },
   "trades": [
@@ -7961,7 +7972,8 @@
     }
   ],
   "oanda_trade_ids": {
-    "BTCUSD": "5964"
+    "BTCUSD": "5964",
+    "GBPUSD": "6196"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-08",
