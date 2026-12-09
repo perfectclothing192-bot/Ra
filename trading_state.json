@@ -1,6 +1,6 @@
 {
-  "account_equity": 120321.0933,
-  "daily_pnl": 0.0,
+  "account_equity": 118362.0986,
+  "daily_pnl": -1958.9946999999956,
   "positions": {
     "BTCUSD": {
       "asset": "BTCUSD",
@@ -23,17 +23,6 @@
       "take_profit": 43.533464176795356,
       "risk_amount": 6016.054665,
       "position_id": "XAGUSD_1796772829.024228"
-    },
-    "XAUUSD_ORB": {
-      "asset": "XAUUSD_ORB",
-      "direction": "LONG",
-      "entry_price": 3768.615,
-      "entry_time": "2026-12-09T00:33:47.947343",
-      "quantity": 75.22419087214806,
-      "stop_loss": 3752.62,
-      "take_profit": 3800.6049999999996,
-      "risk_amount": 6016.054665,
-      "position_id": "XAUUSD_ORB_1796776427.947344"
     }
   },
   "trades": [
@@ -8064,12 +8053,23 @@
       "pnl": 181.2356,
       "pnl_percent": 0.15062902484163476,
       "strategy": "XAGUSD_RSI2"
+    },
+    {
+      "asset": "XAUUSD_ORB",
+      "entry_price": 3768.615,
+      "exit_price": 3752.555,
+      "direction": "LONG",
+      "quantity": 75.22419087214806,
+      "entry_time": "2026-12-09T00:33:47.947343",
+      "exit_time": "2026-12-09T01:08:00.165180",
+      "pnl": -1958.9947,
+      "pnl_percent": -1.6550861493427425,
+      "strategy": "XAUUSD_ORB"
     }
   ],
   "oanda_trade_ids": {
     "BTCUSD": "5964",
-    "XAGUSD": "6239",
-    "XAUUSD_ORB": "6243"
+    "XAGUSD": "6239"
   },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-09",
