@@ -1,7 +1,19 @@
 {
   "account_equity": 129117.0409,
   "daily_pnl": 0.0,
-  "positions": {},
+  "positions": {
+    "XAGUSD_RSI2": {
+      "asset": "XAGUSD_RSI2",
+      "direction": "SHORT",
+      "entry_price": 45.4195,
+      "entry_time": "2026-12-10T10:33:46.830918",
+      "quantity": 1831.3256919113428,
+      "stop_loss": 45.59576171230804,
+      "take_profit": 45.241670000000006,
+      "risk_amount": 6455.8520450000005,
+      "position_id": "XAGUSD_RSI2_1796898826.830922"
+    }
+  },
   "trades": [
     {
       "asset": "EURUSD",
@@ -8068,7 +8080,9 @@
       "strategy": "BTCUSD"
     }
   ],
-  "oanda_trade_ids": {},
+  "oanda_trade_ids": {
+    "XAGUSD_RSI2": "6288"
+  },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-10",
   "daily_baseline_balance": 129117.0409
