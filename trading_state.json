@@ -1,6 +1,6 @@
 {
-  "account_equity": 111623.1105,
-  "daily_pnl": -8697.982799999998,
+  "account_equity": 129117.0409,
+  "daily_pnl": 0.0,
   "positions": {},
   "trades": [
     {
@@ -8070,6 +8070,6 @@
   ],
   "oanda_trade_ids": {},
   "oanda_initial_balance": 99997.7957,
-  "daily_baseline_date": "2026-12-09",
-  "daily_baseline_balance": 120321.0933
+  "daily_baseline_date": "2026-12-10",
+  "daily_baseline_balance": 129117.0409
 }
