@@ -1,7 +1,19 @@
 {
   "account_equity": 119328.9917,
   "daily_pnl": 0.0,
-  "positions": {},
+  "positions": {
+    "BTCUSD_FIB": {
+      "asset": "BTCUSD_FIB",
+      "direction": "LONG",
+      "entry_price": 47147.0,
+      "entry_time": "2026-12-11T02:34:02.811405",
+      "quantity": 0.25704097636550566,
+      "stop_loss": 46798.8191572392,
+      "take_profit": 47408.5,
+      "risk_amount": 5966.449585,
+      "position_id": "BTCUSD_FIB_1796956442.811407"
+    }
+  },
   "trades": [
     {
       "asset": "EURUSD",
@@ -8080,7 +8092,9 @@
       "strategy": "XAGUSD_RSI2"
     }
   ],
-  "oanda_trade_ids": {},
+  "oanda_trade_ids": {
+    "BTCUSD_FIB": "6310"
+  },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-11",
   "daily_baseline_balance": 119328.9917
