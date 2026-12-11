@@ -1,7 +1,19 @@
 {
   "account_equity": 117632.239,
   "daily_pnl": -1696.7526999999973,
-  "positions": {},
+  "positions": {
+    "GBPUSD_FIB": {
+      "asset": "GBPUSD_FIB",
+      "direction": "SHORT",
+      "entry_price": 1.2956,
+      "entry_time": "2026-12-11T12:34:03.476774",
+      "quantity": 105026.23719018711,
+      "stop_loss": 1.2970000339599308,
+      "take_profit": 1.29508,
+      "risk_amount": 5881.61195,
+      "position_id": "GBPUSD_FIB_1796992443.476777"
+    }
+  },
   "trades": [
     {
       "asset": "EURUSD",
@@ -8164,7 +8176,9 @@
       "strategy": "XAGUSD_RSI2"
     }
   ],
-  "oanda_trade_ids": {},
+  "oanda_trade_ids": {
+    "GBPUSD_FIB": "6405"
+  },
   "oanda_initial_balance": 99997.7957,
   "daily_baseline_date": "2026-12-11",
   "daily_baseline_balance": 119328.9917
